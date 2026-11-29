@@ -25,6 +25,7 @@
 | [0575-distribute-candies](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [0922-sort-array-by-parity-ii](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0929-unique-email-addresses](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [1051-height-checker](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
@@ -286,6 +287,7 @@
 | [0392-is-subsequence](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0832-flipping-an-image](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [0922-sort-array-by-parity-ii](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1332-remove-palindromic-subsequences](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1332-remove-palindromic-subsequences) |
 | [1768-merge-strings-alternately](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2000-reverse-prefix-of-word) |
@@ -437,6 +439,7 @@
 | [0389-find-the-difference](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0922-sort-array-by-parity-ii](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1051-height-checker](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1051-height-checker) |
 | [1200-minimum-absolute-difference](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
