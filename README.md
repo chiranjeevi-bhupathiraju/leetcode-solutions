@@ -480,6 +480,7 @@
 | [2094-finding-3-digit-even-numbers](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2248-intersection-of-multiple-arrays](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2248-intersection-of-multiple-arrays) |
 | [2418-sort-the-people](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2418-sort-the-people) |
 | [2578-split-with-minimum-sum](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2578-split-with-minimum-sum) |
@@ -629,6 +630,7 @@
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2974-minimum-number-game](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2974-minimum-number-game) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
