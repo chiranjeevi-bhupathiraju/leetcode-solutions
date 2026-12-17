@@ -3,7 +3,7 @@
  * @return { increment: Function, decrement: Function, reset: Function }
  */
 var createCounter = function (init1) {
-    let x = init1
+   let x = init1
 
     return {
         increment: () => {
@@ -16,6 +16,7 @@ var createCounter = function (init1) {
             return x = init1
         }
     }
+
 };
 
 /**
