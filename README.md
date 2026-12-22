@@ -148,6 +148,7 @@
 | [3925-concatenate-array-with-reverse](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3978-unique-middle-element](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3978-unique-middle-element) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4020-elevator-requests-i](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4020-elevator-requests-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## String
@@ -472,6 +473,7 @@
 | [3945-digit-frequency-score](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3959-check-good-integer) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Sorting
 |  |
 | ------- |
@@ -623,6 +625,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2843-count-symmetric-integers](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2843-count-symmetric-integers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Sliding Window
 |  |
@@ -792,6 +795,7 @@
 | [2413-smallest-even-multiple](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2614-prime-in-diagonal](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
+| [4010-maximize-pair-strength-using-gcd](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Newton's Method
 |  |
 | ------- |
