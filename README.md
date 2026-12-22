@@ -365,6 +365,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0832-flipping-an-image](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0844-backspace-string-compare) |
@@ -408,6 +409,7 @@
 | [0007-reverse-integer](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0069-sqrtx) |
+| [0258-add-digits](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0292-nim-game) |
@@ -793,6 +795,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2614-prime-in-diagonal](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
