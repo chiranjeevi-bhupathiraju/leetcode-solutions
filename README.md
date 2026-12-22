@@ -468,6 +468,7 @@
 | [3783-mirror-distance-of-an-integer](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3870-count-commas-in-range) |
 | [3894-traffic-signal-color](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+| [3908-valid-digit-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3908-valid-digit-number) |
 | [3945-digit-frequency-score](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3959-check-good-integer) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
