@@ -150,6 +150,7 @@
 | [3978-unique-middle-element](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3978-unique-middle-element) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4020-elevator-requests-i](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4020-elevator-requests-i) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## String
 |  |
@@ -474,6 +475,7 @@
 | [3959-check-good-integer](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3959-check-good-integer) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4010-maximize-pair-strength-using-gcd) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Sorting
 |  |
 | ------- |
