@@ -443,6 +443,7 @@
 | [0367-valid-perfect-square](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0415-add-strings) |
+| [0441-arranging-coins](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0504-base-7](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -640,6 +641,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0888-fair-candy-swap](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0888-fair-candy-swap) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1539-kth-missing-positive-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
