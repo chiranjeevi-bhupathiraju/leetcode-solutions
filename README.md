@@ -26,6 +26,7 @@
 | [0496-next-greater-element-i](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0594-longest-harmonious-subsequence) |
+| [0598-range-addition-ii](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0598-range-addition-ii) |
 | [0645-set-mismatch](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0888-fair-candy-swap](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0888-fair-candy-swap) |
@@ -446,6 +447,7 @@
 | [0441-arranging-coins](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0504-base-7](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0598-range-addition-ii](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/0598-range-addition-ii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1266-minimum-time-visiting-all-points](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/chiranjeevi-bhupathiraju/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
